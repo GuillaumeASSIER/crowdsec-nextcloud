@@ -1,6 +1,6 @@
 services:
   db:
-    image: mariadb:13.0.2
+    image: mariadb:13.1.2
     command: --transaction-isolation=READ-COMMITTED --binlog-format=ROW
     restart: unless-stopped
     volumes:
